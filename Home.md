@@ -1,9 +1,7 @@
-![ARpoise Logo](/images/arpoise_logo_rgb-128.png)
+![ARpoise Logo](https://raw.githubusercontent.com/ARPOISE/ARpoise/master/images/arpoise_logo_rgb-128.png)
 # *A*ugmented *R*eality *p*oint *o*f *i*nterest *s*ervice *e*nvironment
 
-Welcome to the ARpoise wiki!
-
-## Overview
+## Welcome to the ARpoise wiki!
 ARpoise is an open-source Augmented Reality service environment that allows AR content designers to create and distribute and AR users to view location based AR content that is created in [Unity](http://unity3d.com). Client applications have been implemented for Android in the 
 [Google Play](http://play.google.com/store/apps/details?id=com.arpoise.ARpoise) Store, and iOS in the 
 Apple [App Store](https://itunes.apple.com/de/app/arpoise/id1451460843).
